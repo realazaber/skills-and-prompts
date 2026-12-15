@@ -6,13 +6,12 @@ AI skills and prompts that have improved my DX with my coding agents.
 Research a language or framework, compare existing rules, approve recommendations individually, then save only the selected standards. This is the reusable workflow used to build Angular and .NET guidelines.
 
 - [Skill](skills/improve-code-standards/SKILL.md)
-- [Copyable prompt](skills/improve-code-standards/improve-code-standards.md) — replace `{{TECHNOLOGY}}`; the other inputs are optional.
 
-The prompt is bundled beside the skill so the package is self-contained and the workflow has one source of truth.
+The skill contains the full workflow in one file so the package is self-contained and has one source of truth.
 
 ### OpenCode usage
 
-Copy the whole `skills/improve-code-standards/` directory into `~/.config/opencode/skills/`, preserving `improve-code-standards.md` beside `SKILL.md`, then restart OpenCode.
+Copy the `skills/improve-code-standards/` directory into `~/.config/opencode/skills/`, then restart OpenCode.
 
 ```text
 /improve-code-standards Angular
